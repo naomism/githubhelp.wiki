@@ -43,4 +43,6 @@ Organizationsは、ビジネスとオープンソースプロジェクトが多�
 Private repositoryは、作成者が指定した作成者と共同編集者のみが表示または提供できるリポジトリです。
 
 ## Pull
-Pull
+Pullとは変更をフェッチしてマージすることです。
+
+## Pull request
